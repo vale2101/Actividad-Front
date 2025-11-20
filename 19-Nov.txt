@@ -1,0 +1,1 @@
+2) Lo que sucede si el producto es null a la hora de hacer el map es que nos mostraria un error porque vemos que se esa usando un método POST pero a la hora de retornar el id y el title nos daría un error porque no se tiene contenido y se obtienen desde product. y se tiene un error de concepto 
