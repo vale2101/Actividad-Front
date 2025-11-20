@@ -1,3 +1,11 @@
 2) Lo que sucede si el producto es null a la hora de hacer el map es que nos mostraria un error porque vemos que se esa usando un método POST pero a la hora de retornar el id y el title nos daría un error porque no se tiene contenido y se obtienen desde product. y se tiene un error de concepto es que se usa post en lugar de get
 
 3)Si el fetch retorna algún error no se obtendrían los productos porque tendríamos un error en la conexión y también se encuentra falla porque al ser un servicio deberíamos tener un método get para poder obtener los productos y poderlos retornar por medio del map
+
+Sección B
+1) El use client sirve para todo lo relacionado con el cliente, para poder hacer uso de hooks, y lo relacionado con las consultas y servicios que se consuman dentro de la aplicación.
+2)Nos sirve para ubicar la metadata y para ubicar componentes generales como un Homelayout.tsx.
+3)Para crear rutas dinámicas creo una carpeta en page y dentro de ella creo un page.tsx
+4)La librería que tiene Next para las validaciones de los formularios de next es Zod que nos permite realizar todo tipo de validaciones en los campos de un formulario como cantidad de caracteres y caracteres faltantes. 
+5)El zod en general nos permite realizar validaciones de los campos de los formularios que se esten usando y el zodResolver verifica los caracteres que se tengan en el campo y resuelve los errores que sean de formato de texto
+6)El uso de middlewares para proteger la rutas 
