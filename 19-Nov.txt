@@ -1,1 +1,3 @@
-2) Lo que sucede si el producto es null a la hora de hacer el map es que nos mostraria un error porque vemos que se esa usando un método POST pero a la hora de retornar el id y el title nos daría un error porque no se tiene contenido y se obtienen desde product. y se tiene un error de concepto 
+2) Lo que sucede si el producto es null a la hora de hacer el map es que nos mostraria un error porque vemos que se esa usando un método POST pero a la hora de retornar el id y el title nos daría un error porque no se tiene contenido y se obtienen desde product. y se tiene un error de concepto es que se usa post en lugar de get
+
+3)Si el fetch retorna algún error no se obtendrían los productos porque tendríamos un error en la conexión y también se encuentra falla porque al ser un servicio deberíamos tener un método get para poder obtener los productos y poderlos retornar por medio del map
